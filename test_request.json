@@ -1,0 +1,10 @@
+{
+  "addresses": [
+    {"address": "ул. Ленина, 10, Москва", "priority": 3},
+    {"address": "пр. Мира, 25, Москва", "priority": 5},
+    {"address": "ул. Тверская, 15, Москва", "priority": 2}
+  ],
+  "weather_condition": "rain",
+  "traffic_condition": "heavy",
+  "special_requirements": ["хрупкий груз", "срочная доставка"]
+}
